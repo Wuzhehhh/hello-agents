@@ -95,3 +95,7 @@ python examples/test_observability2.py
 ## ⚠️ 安全提示
 
 `.env` 文件包含真实 API Key，已被 `.gitignore` 排除，**切勿提交到仓库**。如果你曾误提交过 Key，请立即到服务商后台重置。
+
+## 🗓️ 学习记录
+
+- [x] 2026-12-01 完成 Git / GitHub 首次提交练习
