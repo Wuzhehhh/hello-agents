@@ -1,0 +1,7 @@
+# 核心依赖
+openai>=1.30.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# RAG 向量检索（可选，仅 knowledge_base 工具使用）
+sentence-transformers>=2.2.0
